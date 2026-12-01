@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-app: #f8f7f4;
+    --bg-sidebar: #f2f1ed;
+    --bg-card: #ffffff;
+    --bg-elevated: #faf9f6;
+    --border-subtle: #e5e3dc;
+    --border-strong: #d3d0c7;
+    --ink: #181715;
+    --ink-soft: #5c5952;
+    --ink-faint: #8e8a81;
+    --accent: #181715;
+    --accent-fg: #ffffff;
+    --sky-top: linear-gradient(180deg, rgba(147, 197, 253, 0.32) 0%, rgba(186, 230, 253, 0.14) 52%, rgba(242, 241, 237, 0) 100%);
+  }
+
+  .dark {
+    --bg-app: #161617;
+    --bg-sidebar: #1c1c1e;
+    --bg-card: #222225;
+    --bg-elevated: #28282c;
+    --border-subtle: #2f2f34;
+    --border-strong: #3e3e45;
+    --ink: #f3f2ef;
+    --ink-soft: #a5a39e;
+    --ink-faint: #75736e;
+    --accent: #f3f2ef;
+    --accent-fg: #161617;
+    --sky-top: linear-gradient(180deg, rgba(56, 189, 248, 0.16) 0%, rgba(14, 165, 233, 0.05) 55%, rgba(28, 28, 30, 0) 100%);
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    background: var(--bg-app);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
+
+.font-editorial {
+  font-family: 'Newsreader', Georgia, serif;
+  font-optical-sizing: auto;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.surface-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.surface-elevated {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.text-ink {
+  color: var(--ink);
+}
+.text-ink-soft {
+  color: var(--ink-soft);
+}
+.text-ink-faint {
+  color: var(--ink-faint);
+}
+
+.border-subtle {
+  border-color: var(--border-subtle);
+}
+.border-strong {
+  border-color: var(--border-strong);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* Custom calm scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 125, 118, 0.25);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 125, 118, 0.45);
+}
